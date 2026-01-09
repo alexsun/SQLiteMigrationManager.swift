@@ -1,7 +1,7 @@
 import Foundation
-import SQLite
+import SQLiteSwift
 
-private typealias Expression = SQLite.Expression
+private typealias Expression = SQLiteSwift.Expression
 
 private struct MigrationDB {
   static let table = Table("schema_migrations")
